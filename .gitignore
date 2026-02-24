@@ -1,0 +1,41 @@
+# Unreal Engine 5 .gitignore 
+# Binaries and build artifacts 
+Plugins/ 
+Plugins/DungeonG25833380f055V12/ 
+Binaries/ 
+Build/ 
+DerivedDataCache/ 
+Intermediate/ 
+Saved/ 
+Export/ 
+.vs/ 
+.vscode/ 
+*.VC.db 
+*.VC.opendb 
+*.VC.suo 
+*.VC.user 
+*.vcxproj.filters 
+*.sdf 
+*.user 
+*.bak 
+*.log 
+*.obj 
+*.exe 
+*.dll 
+*.lib 
+*.pdb 
+*.ilk 
+*.idb 
+*.ipch 
+
+# Project-specific files 
+*.uproject.user 
+*.sln.user 
+# Mac specific files 
+.DS_Store 
+# Linux specific files 
+*.o 
+*.so 
+# Visual Studio Code specific files 
+.vscode/
+
